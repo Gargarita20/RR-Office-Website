@@ -1,0 +1,98 @@
+@font-face {
+    font-family: "IBMPlexSan";
+    font-display: swap;
+    font-style: normal;
+    src: url(../fonts/IBMPlexSans-Regular.ttf) format('ttf');
+}
+
+:root{
+
+}
+
+body{
+    font-family: "IBMPlexSan", sans-serif;
+}
+
+.wrapper{
+    margin: 0;
+    padding: 0 32px;
+    box-sizing: border-box;
+}
+
+.brand{
+    /* border: 1px solid black; */
+    text-align: center ;
+}
+
+.brand_img{
+    max-width: 220px;
+}
+
+.nav{
+    list-style: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+    padding: 0;
+}
+
+.nav::before, .nav::after{
+    content: "";
+    height: 1px;
+    background-color: black;
+    width: 100%;
+}
+
+.nav li{
+    transition: 300ms;
+    /* border: 1px solid red; */
+}
+.nav a{
+    text-transform: uppercase;
+    /* palitan font */
+    transition: 200ms;
+    text-decoration: none;
+    color: black;
+    padding: 12px;
+    display: block;
+    /* border: 1px solid; */
+}
+.nav a:hover{
+    background-color: rgb(173, 173, 173);
+    color: white;
+}
+
+.carousel{
+    border: 1px solid ;
+}
+
+footer{
+    margin: 16px 0 ;
+    padding: 8px 0;
+    display: grid;
+    column-gap: 24px;   
+    grid-template-columns: 0.5fr 1fr;
+    background-color: rgb(192, 192, 192);
+}
+
+.logo_wrapper{
+    text-align: end;
+}
+
+.footer_info p{
+    text-transform: uppercase;
+    font-weight: 600;
+
+}
+
+.footer_phone{
+    text-decoration: none;
+    font-style: italic;
+    color: black;
+}
+
+.footer_logo{
+    max-width: 172px;
+}
