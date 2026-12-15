@@ -28,16 +28,33 @@
                         <a href="about.html">About</a>
                     </li>
                     <li>
-                        <a href="contacts.html">Contacts</a>
+                        <a href="contacts.html" class="active">Contacts</a>
                     </li>
                 </ul>
             </nav>
     
             <!-- Main Content -->
-            <!-- Carousel -->
+            <!-- Form -->
 
-            <div class="carousel">
+            <div class="form">
+                <form action="" method="post" id="submitform">
+                    <h2 class="form_header">Contact Us</h2>
+                    <p>Name</p>
+                    <input type="text" placeholder="First name" required>
+                    <input type="text" placeholder="Last name" required>
 
+                    <p>Email</p>
+                    <input type="email" name="email" id="" required>
+
+                    <p>Contact Number</p>
+                    <input type="text" name="number" id="telnumber" pattern="[0-9]*" inputmode="numeric" required>
+                    
+                    <p>Message</p>
+                    <textarea name="" id="" rows="9" cols="30" required></textarea>
+
+                    <input type="submit" value="Submit" class="form_submit">
+
+                </form>
             </div>
 
             
@@ -61,6 +78,6 @@
 
         </div>
     </div>
-    <script src=""></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
